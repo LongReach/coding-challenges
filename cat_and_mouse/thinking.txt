@@ -17,11 +17,11 @@ The opening state would be:
 
 (1, 2, True)
 
-Each possible state can yield a mouse victory, a cat victory, or a draw. If it's the mouse's turn and any child state (a turn the mouse can take) yields a mouse victory, then the current state also yields a mouse victory. If all of the child states yield a cat victory, then the current state yields a cat victory.
+Each possible state can yield a mouse victory, a cat victory, or a draw. If it's the mouse's turn and any child state (a turn the mouse can take) yields a mouse victory, then the current state also yields a mouse victory. If all the child states yield a cat victory, then the current state yields a cat victory.
 
 The same idea applies in reverse for the cat. When we get a clear victory for a state, we can save this result in a state lookup table to cut down on computation.
 
-Draws are more challenging to determine. Whether a state yields a draw depends on the path taken to get there (the states covered on previous turns), so it's not helpful to save a draw result in the state lookup table. Maybe the draw result will change to a victory if the game reaches the state by some other route.
+Draws are more challenging to determine. Just because a move takes us to some state that could have been visited on an earlier turn, we can't necessarily count this outcome as a draw. "Could have been" isn't the same as was. Any given state can be reached by different routes.
 
 Solutions
 ========================================================
@@ -73,7 +73,10 @@ Optimization 1: we limit the number of turns. At worst, the mouse travels throug
 
 Optimization 2: we try to explore states that seem MORE LIKELY to lead to a victory before we explore those that are less likely.
 
+Approach:
+---
 
+Pull state from front of to-explore queue. Add untouched neighbors to back of queue, put state back there, too, and continue. If no untouched neighbors, try to resolve. If no resolve, throw it at the back.
 
 
 

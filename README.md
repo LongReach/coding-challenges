@@ -19,6 +19,7 @@ I did use Claude to generate a README for each challenge's folder.
 | Folder Name | Problem Name | Difficulty | Solved |
 |---|---|---|---|
 | [bin_move_ops](bin_move_ops/) | 3228. Maximum Number of Operations to Move Ones to the End | medium | yes |
+| [cat_and_mouse](cat_and_mouse/) | 913. Cat and Mouse | hard | yes |
 | [collisions_counter](collisions_counter/) | 2211. Count Collisions on a Road | medium | yes |
 | [grid_partition](grid_partition/) | 3548. Equal Sum Grid Partition II | hard | yes |
 | [grid_queries](grid_queries/) | 2503. Maximum Number of Points From Grid Queries | hard | yes |
