@@ -2,7 +2,7 @@
 
 ## What Is This?
 
-To sharpen my skills for job interviews, I've solved a few problems on [leetcode](https://leetcode.com/)
+To sharpen my skills for job interviews, I've solved a few problems on [leetcode](https://leetcode.com/). The "hard"-rated ones really are hard.
 
 I've put my solutions here in hopes of getting potential employers to see that I'm an intelligent, serious programmer who's experienced with algorithms. And that, despite my being middle-aged, I'm still sharp.
 
