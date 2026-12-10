@@ -24,6 +24,7 @@ I did use Claude to generate a README for each challenge's folder.
 | [grid_partition](grid_partition/) | 3548. Equal Sum Grid Partition II | hard | yes |
 | [grid_queries](grid_queries/) | 2503. Maximum Number of Points From Grid Queries | hard | yes |
 | [median_of_arrays](median_of_arrays/) | 4. Median of Two Sorted Arrays | hard | yes |
+| [minimum_window_substring](minimum_window_substring/) | 76. Minimum Window Substring | hard | yes |
 | [plank_ants](plank_ants/) | 1503. Last Moment Before All Ants Fall Out of a Plank | medium | no |
 | [poor_pigs](poor_pigs/) | 458. Poor Pigs | hard | yes |
 | [random_with_blacklist](random_with_blacklist/) | 710. Random Pick with Blacklist | hard | yes |
